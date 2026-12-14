@@ -1,0 +1,4 @@
+.shots/
+out/
+node_modules/
+*.log
